@@ -41,7 +41,6 @@ public class ConnyBlue extends OpMode {
         backRight.setDirection(DcMotor.Direction.REVERSE);
         frontRight.setDirection(DcMotor.Direction.REVERSE);
         frontLeft.setDirection(DcMotor.Direction.REVERSE);
-        intake.setDirection(DcMotor.Direction.REVERSE);
         telemetry.addData("Status", "Initialized");
 
         limelight.setPollRateHz(100);
@@ -112,11 +111,16 @@ public class ConnyBlue extends OpMode {
         }
 
         if (gamepad2.right_trigger > 0.5) {
-            intake.setPower(1);
+            intake.setPower(0.75);
         } else if (gamepad2.left_trigger > 0.5) {
-            intake.setPower(-1);
+            intake.setPower(-0.75);
         } else {
             intake.setPower(0);
+        }
+        if (gamepad2.a) {
+            extractor.setPosition(0.39);
+        } else {
+            extractor.setPosition(1);
         }
 
         telemetry.update();
