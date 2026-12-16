@@ -49,7 +49,7 @@ public class ConnyBlue extends OpMode {
 
     @Override
     public void start() {
-        flyWheel.setPower(0.43);
+        flyWheel.setPower(0.435);
     }
 
     @Override
@@ -82,9 +82,9 @@ public class ConnyBlue extends OpMode {
         }
 
         if (gamepad1.y) {
-            flyWheel.setPower(0.45);
+            flyWheel.setPower(0.47);
         } else {
-            flyWheel.setPower(0.43);
+            flyWheel.setPower(0.435);
         }
 
         // Auto-aim

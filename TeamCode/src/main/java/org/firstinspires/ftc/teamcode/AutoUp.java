@@ -40,7 +40,7 @@ public class AutoUp extends LinearOpMode {
         intake.setDirection(DcMotor.Direction.REVERSE);
         telemetry.addData("Status", "Initialized");
         telemetry.update();
-        flyWheel.setPower(0.41);
+        flyWheel.setPower(0.435);
         sleep(6000);
         feeder.setPower(1);
         sleep(1500);
@@ -51,7 +51,7 @@ public class AutoUp extends LinearOpMode {
             intake.setPower(-1);
             sleep(1250);
             feeder.setPower(0);
-            sleep(500);
+            sleep(550);
             intake.setPower(0);
             sleep(1000);
         }
@@ -60,7 +60,7 @@ public class AutoUp extends LinearOpMode {
         backRight.setPower(0.6);
         backLeft.setPower(-0.75);
         frontLeft.setPower(0.65);
-        sleep(1100);
+        sleep(800);
         flyWheel.setPower(0);
         frontRight.setPower(-0.6);
         backRight.setPower(-0.6);

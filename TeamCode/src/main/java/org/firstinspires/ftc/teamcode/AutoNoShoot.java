@@ -45,7 +45,7 @@ public class AutoNoShoot extends LinearOpMode {
         backRight.setPower(1);
         frontLeft.setPower(1);
         backLeft.setPower(1);
-        sleep(750);
+        sleep(200);
         frontRight.setPower(0);
         backRight.setPower(0);
         frontLeft.setPower(0);
